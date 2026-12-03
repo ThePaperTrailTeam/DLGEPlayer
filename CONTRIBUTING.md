@@ -82,8 +82,9 @@ a sample.
 - A parser never panics on bad input. It returns an error.
 - Add dependencies sparingly, and say in the pull request why the standard
   library or an existing dependency does not do the job.
-- The project is GPL-3.0-or-later. A dependency must have a licence that is
-  compatible with it.
+- The project is under CC BY-NC 4.0. A dependency must have a licence that
+  lets a non-commercial project use it, such as MIT, Apache-2.0, BSD, zlib,
+  or MPL-2.0. Do not add a GPL dependency.
 - Do not copy code from a project that has no licence. Use its notes, and
   write the code again.
 

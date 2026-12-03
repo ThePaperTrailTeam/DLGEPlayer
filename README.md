@@ -14,7 +14,7 @@ _Haunted Dark Bridal and MORE,BLOOD, on your computer and your phone, from your 
 ![Android](https://img.shields.io/badge/android-e11d48?style=for-the-badge&logo=android&logoColor=ffffff)
 ![iOS](https://img.shields.io/badge/ios-e11d48?style=for-the-badge&logo=apple&logoColor=ffffff)
 ![SideStore](https://img.shields.io/badge/sidestore-4c0519?style=for-the-badge)
-[![GPL-3.0 licence](https://img.shields.io/badge/gpl--3.0_licence-1f0a0e?style=for-the-badge)](LICENSE)
+[![CC BY-NC licence](https://img.shields.io/badge/cc_by--nc_licence-1f0a0e?style=for-the-badge)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/ko--fi-support_this_project-f26a1b?style=for-the-badge&logo=ko-fi&logoColor=ffffff)](https://ko-fi.com/stivengjekaj)
 
 <p align="center">
@@ -265,6 +265,6 @@ If you find DLGE Player useful, you can support its development here.
 
 ## Licence
 
-The code is under the GPL-3.0-or-later licence. See [LICENSE](LICENSE).
+The code is under the CC BY-NC 4.0 licence. You can fork, change, and share it with credit, but not for a commercial purpose. See [LICENSE](LICENSE).
 Diabolik Lovers and its art, voices, music, and text belong to Idea Factory,
 Otomate, and Rejet.

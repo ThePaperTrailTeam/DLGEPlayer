@@ -13,7 +13,10 @@ Each entry gives the reason.
   to play the Switch release on other devices.
 - **The repository is public.** The owner chose this on 2026-10-30. Reason:
   the repository holds no game data, so it is safe to publish.
-- **The licence is GPL-3.0-or-later.** The owner chose this on 2026-10-30.
+- **The licence is CC BY-NC 4.0.** The owner chose GPL-3.0-or-later on
+  2026-10-30, and changed it to CC BY-NC 4.0 on 2026-12-03. Reason: all
+  projects of Paper Trail Development use one licence that lets people fork
+  with credit, but not for a commercial purpose.
 
 ## What the repository holds
 
@@ -66,7 +69,7 @@ Each entry gives the reason.
   Godot loops from a loop offset to the end of the stream. `manifest.json`
   gives the loop start.
 - **The `cridecoder` crate decodes HCA.** It has the MIT licence, which
-  agrees with the GPL. Reason: it decodes all 38546 HCA files of the dump
+  lets this project use it. Reason: it decodes all 38546 HCA files of the dump
   with no error, so a second decoder gives no gain.
 - **The `vorbis_rs` crate encodes Ogg Vorbis.** It builds libvorbis from
   source with the C compiler of the target, also for Android and iOS. The
