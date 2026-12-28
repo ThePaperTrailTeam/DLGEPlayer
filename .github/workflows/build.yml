@@ -96,8 +96,12 @@ jobs:
           curl -sSLO "$base/SHA512-SUMS.txt"
           grep -E "_${{ matrix.godot }}.zip|_export_templates.tpz" SHA512-SUMS.txt | grep -v mono > sums
           if command -v sha512sum >/dev/null; then sha512sum -c sums; else shasum -a 512 -c sums; fi
-          unzip -q "Godot_v$GODOT_VERSION-stable_${{ matrix.godot }}.zip"
-          unzip -q "Godot_v$GODOT_VERSION-stable_export_templates.tpz" -d ~/godot-templates
+          # The Windows runner has no unzip, but it has 7z.
+          extract() {
+            if command -v unzip >/dev/null; then unzip -q "$1"; else 7z x -y -tzip "$1" >/dev/null; fi
+          }
+          extract "Godot_v$GODOT_VERSION-stable_${{ matrix.godot }}.zip"
+          (cd ~/godot-templates && extract ~/godot/"Godot_v$GODOT_VERSION-stable_export_templates.tpz")
           rm -f ./*.zip ./*.tpz
       - name: install the export templates
         run: |
