@@ -165,17 +165,24 @@ func show_setup(message: String = "") -> void:
 	_file_row(box, "Game (NSP)", "input", ["*.nsp"], FileDialog.FILE_MODE_OPEN_FILE)
 	_file_row(box, "prod.keys", "keys", ["*.keys"], FileDialog.FILE_MODE_OPEN_FILE)
 	_file_row(box, "Import folder", "out", [], FileDialog.FILE_MODE_OPEN_DIR)
+	var has_patch := FileAccess.file_exists(PATCH)
+	if not _setup.has("english"):
+		_setup.english = has_patch
+	if not _setup.has("small"):
+		# A phone has less storage, so the smaller files are the default there.
+		_setup.small = App.mobile
 	var english := CheckBox.new()
 	english.text = "English translation"
-	english.button_pressed = FileAccess.file_exists(PATCH)
-	english.disabled = not FileAccess.file_exists(PATCH)
+	english.button_pressed = has_patch and bool(_setup.english)
+	english.disabled = not has_patch
+	english.toggled.connect(func(on: bool): _setup.english = on)
 	english.add_theme_font_size_override("font_size", 32)
 	box.add_child(english)
 	var small := CheckBox.new()
 	small.text = "Smaller files (WebP images, lower audio quality)"
 	small.add_theme_font_size_override("font_size", 32)
-	# A phone has less storage, so the smaller files are the default there.
-	small.button_pressed = App.mobile
+	small.button_pressed = bool(_setup.small)
+	small.toggled.connect(func(on: bool): _setup.small = on)
 	box.add_child(small)
 	if message != "":
 		var m := Ui.label(message, 30, Color(1, 0.55, 0.55))
