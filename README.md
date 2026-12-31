@@ -6,6 +6,7 @@
 
 _Haunted Dark Bridal and MORE,BLOOD, on your computer and your phone, from your own copy_
 
+[![Downloads](https://img.shields.io/github/downloads/ThePaperTrailTeam/DLGEPlayer/total?style=for-the-badge&label=downloads&labelColor=1f0a0e&color=be123c&logo=github&logoColor=ffffff)](https://github.com/ThePaperTrailTeam/DLGEPlayer/releases)
 ![Rust](https://img.shields.io/badge/rust-7f1d1d?style=for-the-badge&logo=rust&logoColor=ffffff)
 ![Godot 4](https://img.shields.io/badge/godot_4-9f1239?style=for-the-badge&logo=godotengine&logoColor=ffffff)
 ![Windows](https://img.shields.io/badge/windows-be123c?style=for-the-badge&logo=windows&logoColor=ffffff)
